@@ -1,4 +1,4 @@
-import { setWorldConstructor, World } from '@cucumber/cucumber';
+import { setWorldConstructor, World } from '@semantic-cucumber/cucumber';
 
 export interface ShopResponse {
   readonly status: number;
